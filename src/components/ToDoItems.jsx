@@ -1,5 +1,5 @@
 import React from 'react'
-import './CSS/Todoitems.css'
+import './css/Todoitems.css'
 import tick from './assets/tick.png'
 import not_tick from './assets/not_tick.png'
 import cross from './assets/cross.png'

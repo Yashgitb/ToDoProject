@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react'
-import './CSS/Todo.css'
+import './css/Todo.css'
 import ToDoItems from './ToDoItems';
 let count = 0;
 
